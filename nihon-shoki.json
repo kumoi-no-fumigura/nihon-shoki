@@ -46,7 +46,10 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 215,
+  "note": "AI による現代語訳"
+ },
  "blocks": [
   {
    "id": "nihon-shoki-0001",
@@ -4669,7 +4672,8 @@
   "chars": 344865,
   "poems": 0,
   "editions": 3,
-  "updated": "2026-10-31",
-  "updated_at": "2026-10-31T00:28:42+09:00"
+  "updated": "2026-11-22",
+  "updated_at": "2026-11-22T03:01:24+09:00",
+  "yaku": 215
  }
 }
